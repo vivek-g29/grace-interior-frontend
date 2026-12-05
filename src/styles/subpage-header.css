@@ -1,0 +1,79 @@
+/* subpage-header.css: Top bar shared by the /amc, /book, /services and /areas/* pages.
+   Used by: AmcPage, BookPage, ServicesPage, AreaPage */
+
+.amc-top {
+  position: sticky;
+  top: 0;
+  z-index: 60;
+  background: var(--card);
+  box-shadow: 0 4px 12px color-mix(in srgb, var(--c-lo) 50%, transparent);
+}
+
+.amc-top .wrap {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  height: 64px;
+}
+
+.amc-back {
+  display: grid;
+  place-items: center;
+  width: 40px;
+  height: 40px;
+  border-radius: 12px;
+  background: var(--bg);
+  color: var(--ink);
+  box-shadow: var(--clay-sm);
+  border: 0;
+  cursor: pointer;
+}
+
+.amc-top .ttl {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  font-weight: 800;
+  font-size: 17px;
+}
+
+.amc-top .logo {
+  display: grid;
+  place-items: center;
+  flex: none;
+  width: 38px;
+  height: 38px;
+  padding: 3px;
+  border-radius: 10px;
+  background: #fff;
+  box-shadow: var(--clay-sm);
+  color: var(--blue);
+}
+
+.amc-call {
+  margin-left: auto;
+}
+
+.amc-right {
+  margin-left: auto;
+  display: flex;
+  gap: 8px;
+}
+
+.amc-top .ttl .muted {
+  color: var(--muted);
+  font-weight: 600;
+}
+
+@media (max-width: 600px) {
+  .amc-right .btn-red span,
+  .amc-top .ttl .muted {
+    display: none;
+  }
+}
+
+@media (max-width: 900px) {
+  .amc-top {
+    position: static;
+  }
+}

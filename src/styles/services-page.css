@@ -1,0 +1,77 @@
+/* services-page.css: Services and quotations page.
+   Used by: route /services, components/ServicesPage.jsx */
+
+.sv-tabs {
+  position: sticky;
+  top: 64px;
+  z-index: 55;
+  background: var(--bg);
+  padding: 12px 0;
+}
+
+.sv-tabs .wrap {
+  display: flex;
+  justify-content: center;
+  gap: 8px;
+  overflow-x: auto;
+}
+
+.sv-tab {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  border: 0;
+  border-radius: 12px;
+  padding: 10px 18px;
+  font-weight: 700;
+  font-size: 15px;
+  color: var(--ink);
+  background: var(--card);
+  box-shadow: var(--clay-sm);
+  cursor: pointer;
+  white-space: nowrap;
+}
+
+.sv-tab.on {
+  background: var(--blue);
+  color: #fff;
+  box-shadow: var(--clay-btn);
+}
+
+.sv-page {
+  padding-bottom: 64px;
+}
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+@media (max-width: 900px) {
+  .sv-tabs {
+    position: static;
+  }
+}
+
+@media (max-width: 600px) {
+  .sv-tabs .wrap {
+    justify-content: flex-start;
+    scrollbar-width: none;
+  }
+
+  .sv-tab {
+    padding: 9px 14px;
+  }
+}

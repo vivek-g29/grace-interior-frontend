@@ -1,0 +1,92 @@
+/* buttons.css: Shared button styles: .btn and its colour variants.
+   Used by: every page */
+
+.btn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+  font-weight: 700;
+  font-size: 15px;
+  border: 2px solid transparent;
+  cursor: pointer;
+  transition: transform .15s, background .15s;
+  border-radius: 12px;
+  padding: 12px 20px;
+}
+
+.btn-red {
+  background: var(--red);
+  color: #fff;
+}
+
+.btn-blue {
+  background: var(--blue);
+  color: #fff;
+}
+
+.btn-blue:hover {
+  background: var(--blue-dark);
+}
+
+.btn-white {
+  background: #fff;
+  color: var(--blue);
+  box-shadow: 3px 4px 8px rgba(0, 50, 45, .25);
+}
+
+.btn-outline {
+  border-color: var(--blue);
+  color: var(--blue);
+  background: transparent;
+  box-shadow: var(--clay-sm);
+}
+
+.btn-outline:hover {
+  background: var(--blue-soft);
+}
+
+.btn-green {
+  background: var(--green);
+  color: #fff;
+}
+
+.btn-sm {
+  font-size: 13px;
+  border-radius: 10px;
+}
+
+.btn[disabled] {
+  opacity: .65;
+  cursor: not-allowed;
+}
+
+.btn-red,
+.btn-blue,
+.btn-green {
+  box-shadow: var(--clay-btn);
+}
+
+.center .btn-outline {
+  background: var(--card);
+  border-color: transparent;
+}
+
+.btn:active {
+  transform: translateY(1px);
+  box-shadow: inset 2px 2px 5px rgba(0, 0, 0, .25);
+}
+
+.btn-red:hover {
+  background: #b83a24;
+}
+
+.btn-ghost {
+  background: rgba(255, 255, 255, .14);
+  color: #fff;
+  border-color: rgba(255, 255, 255, .55);
+}
+
+.btn-ghost:hover {
+  background: rgba(255, 255, 255, .26);
+}

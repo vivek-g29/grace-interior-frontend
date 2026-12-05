@@ -1,0 +1,383 @@
+/* ac-services.css: AC tab of the /services page (cards, quote cards, emergency banner).
+   Used by: components/AcServices.jsx */
+
+.ac-head {
+  text-align: center;
+  padding: 28px 0 4px;
+}
+
+.ac-head h1 {
+  display: inline-flex;
+  align-items: center;
+  gap: 12px;
+  font-size: clamp(26px, 4vw, 40px);
+}
+
+.ac-head h1 svg {
+  color: var(--blue);
+}
+
+.ac-head p {
+  max-width: 640px;
+  margin: 10px auto 0;
+  color: var(--muted);
+  font-size: 16px;
+}
+
+.ac-head .ac-rev {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  font-size: 14px;
+}
+
+.ac-rev svg {
+  width: 16px;
+  height: 16px;
+  color: var(--star);
+}
+
+/* group titles */
+.ac-gh {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  margin: 36px 0 18px;
+}
+
+.ac-gh h2 {
+  display: inline-flex;
+  align-items: center;
+  gap: 10px;
+  font-size: 22px;
+}
+
+.ac-gh h2 svg {
+  color: var(--blue);
+}
+
+.ac-gh .ln {
+  flex: 1;
+  height: 1px;
+  background: var(--line);
+}
+
+.ac-count {
+  font-size: 13px;
+  color: var(--muted);
+}
+
+.ac-note {
+  flex: none;
+  font-size: 13px;
+  font-weight: 600;
+  padding: 4px 12px;
+  border-radius: 999px;
+  background: #fff3d6;
+  color: #a35a08;
+  border: 1px solid #f2d79a;
+}
+
+/* cards */
+.ac-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 22px;
+}
+
+.ac-card {
+  display: flex;
+  flex-direction: column;
+  overflow: hidden;
+  background: var(--card);
+  border: 1px solid var(--line);
+  border-radius: 18px;
+  box-shadow: var(--clay);
+}
+
+.ac-photo {
+  position: relative;
+  aspect-ratio: 2 / 1;
+  display: grid;
+  place-items: center;
+  background: linear-gradient(135deg, #dff5ee, #9ddccb);
+  color: var(--blue);
+}
+
+.ac-photo img {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+.ac-photo::after {
+  content: "";
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(to top, rgba(8, 20, 18, .72), rgba(8, 20, 18, 0) 60%);
+}
+
+.ac-ph svg {
+  width: 44px;
+  height: 44px;
+  stroke-width: 1.5;
+}
+
+.ac-photo h3 {
+  position: absolute;
+  left: 16px;
+  right: 16px;
+  bottom: 12px;
+  z-index: 2;
+  color: #fff;
+  font-size: 20px;
+  line-height: 1.2;
+}
+
+.ac-new {
+  position: absolute;
+  top: 12px;
+  right: 12px;
+  z-index: 2;
+  background: #6a3fd1;
+  color: #fff;
+  font-size: 11px;
+  font-weight: 800;
+  letter-spacing: .5px;
+  padding: 3px 10px;
+  border-radius: 8px;
+}
+
+.ac-body {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+  flex: 1;
+  padding: 16px 18px 18px;
+}
+
+.ac-rating {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  font-size: 13px;
+}
+
+.ac-rating span {
+  color: var(--muted);
+}
+
+.ac-stars {
+  display: inline-flex;
+  gap: 2px;
+  color: var(--line);
+}
+
+.ac-stars svg {
+  width: 15px;
+  height: 15px;
+}
+
+.ac-stars .on {
+  color: var(--star);
+}
+
+.ac-desc {
+  color: var(--muted);
+  font-size: 14.5px;
+  line-height: 1.5;
+}
+
+.ac-feat {
+  list-style: none;
+  padding: 0;
+  display: grid;
+  gap: 7px;
+  font-size: 14px;
+}
+
+.ac-feat li {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
+.ac-feat svg {
+  flex: none;
+  width: 17px;
+  height: 17px;
+  color: var(--ac);
+}
+
+
+
+
+
+
+
+
+
+
+
+.ac-book {
+  background: var(--ac);
+  color: #fff;
+  box-shadow: var(--clay-btn);
+}
+
+.ac-wa {
+  background: #1da851;
+  color: #fff;
+  box-shadow: var(--clay-btn);
+}
+
+.ac-book,
+.ac-wa {
+  margin-top: auto;
+}
+
+
+/* emergency VIP banner */
+.ac-vip {
+  position: relative;
+  display: grid;
+  grid-template-columns: 1fr auto;
+  gap: 18px 28px;
+  align-items: center;
+  margin-top: 40px;
+  padding: 26px 28px;
+  border-radius: 22px;
+  background: #0f2623;
+  color: #fff;
+  overflow: hidden;
+}
+
+.ac-vip .tag {
+  position: absolute;
+  top: 0;
+  right: 0;
+  padding: 6px 18px;
+  border-bottom-left-radius: 14px;
+  background: var(--star);
+  color: #1b1b1b;
+  font-size: 13px;
+  font-weight: 800;
+}
+
+.ac-vip-l {
+  display: grid;
+  gap: 14px;
+}
+
+.ac-vip-t {
+  display: flex;
+  align-items: center;
+  gap: 14px;
+}
+
+.ac-vip-ic {
+  display: grid;
+  place-items: center;
+  flex: none;
+  width: 56px;
+  height: 56px;
+  border-radius: 16px;
+  background: rgba(245, 165, 36, .18);
+  color: var(--star);
+}
+
+.ac-vip-t h3 {
+  font-size: 22px;
+}
+
+.ac-vip-t p {
+  color: rgba(255, 255, 255, .7);
+  font-size: 14px;
+}
+
+.ac-vip-perks {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px 20px;
+  list-style: none;
+  padding: 0;
+  font-size: 14px;
+}
+
+.ac-vip-perks li {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+}
+
+.ac-vip-perks svg {
+  width: 16px;
+  height: 16px;
+  color: var(--star);
+}
+
+.ac-vip-r {
+  display: flex;
+  align-items: center;
+  gap: 20px;
+}
+
+
+
+
+.ac-vip .btn {
+  background: var(--star);
+  color: #1b1b1b;
+}
+
+.ac-help {
+  text-align: center;
+  margin-top: 30px;
+  color: var(--muted);
+}
+
+.ac-help .btn {
+  margin-top: 10px;
+}
+
+@media (max-width: 900px) {
+  .ac-grid {
+    grid-template-columns: 1fr 1fr;
+  }
+
+  .ac-vip {
+    grid-template-columns: 1fr;
+  }
+}
+
+@media (max-width: 600px) {
+  .ac-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .ac-gh {
+    flex-wrap: wrap;
+  }
+}
+
+
+/* ac-services.css */
+@media (max-width: 600px) {
+  .ac-vip {
+    padding: 22px 18px;
+  }
+
+  .ac-vip-r {
+    flex-wrap: wrap;
+  }
+
+  .ac-vip-price {
+    font-size: 36px;
+  }
+
+  .ac-gh h2 {
+    font-size: 19px;
+  }
+}

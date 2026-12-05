@@ -1,0 +1,65 @@
+/* before-after.css: Before / after comparison block.
+   Used by: components/BeforeAfter.jsx */
+
+.ba {
+  background: var(--card);
+  overflow: hidden;
+  max-width: 780px;
+  margin: 0 auto;
+  box-shadow: var(--clay);
+  border-radius: 22px;
+}
+
+.ba-img {
+  position: relative;
+  width: min(440px, calc(100% - 40px));
+  margin: 24px auto 0;
+  aspect-ratio: 1760 / 1328;
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  overflow: hidden;
+  border-radius: 14px;
+}
+
+.ba-img div {
+  display: grid;
+  place-items: center;
+  font-weight: 800;
+  color: #fff;
+  font-size: 18px;
+}
+
+.ba-img .a {
+  background: linear-gradient(135deg, #3dbfa8, #0e9f8e);
+}
+
+.ba-img .b {
+  background: linear-gradient(135deg, #6b5a45, #3d3226);
+}
+
+.ba-img img {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+.ba-body {
+  padding: 24px 28px;
+  display: flex;
+  flex-wrap: wrap;
+  gap: 14px;
+  align-items: center;
+  justify-content: space-between;
+}
+
+.ba-body h3 {
+  font-size: 20px;
+}
+
+.ba-body p {
+  color: var(--muted);
+  font-size: 15px;
+  max-width: 520px;
+}

@@ -1,0 +1,44 @@
+/* why-us.css: "Why FreezeAC?" cards.
+   Used by: components/WhyUs.jsx */
+
+.why-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 20px;
+}
+
+.why {
+  background: var(--card);
+  padding: 26px;
+  box-shadow: var(--clay);
+  border-radius: 18px;
+}
+
+.why h3 {
+  font-size: 19px;
+  margin-bottom: 8px;
+  display: inline-flex;
+  align-items: center;
+  gap: 10px;
+}
+
+.why p {
+  color: var(--muted);
+  font-size: 15px;
+}
+
+.why h3 svg {
+  color: var(--blue);
+}
+
+@media (max-width: 900px) {
+  .why-grid {
+    grid-template-columns: 1fr 1fr;
+  }
+}
+
+@media (max-width: 600px) {
+  .why-grid {
+    grid-template-columns: 1fr;
+  }
+}

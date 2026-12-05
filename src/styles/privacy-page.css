@@ -1,0 +1,181 @@
+/* privacy-page.css: Privacy Policy page (cards reuse the .tc-* styles from terms-page.css).
+   Used by: route /privacy, components/PrivacyPage.jsx */
+
+/* section titles with a line */
+.pv-sec {
+  display: flex;
+  align-items: center;
+  gap: 14px;
+  margin: 44px 0 20px;
+}
+
+.pv-sec h2 {
+  display: inline-flex;
+  align-items: center;
+  gap: 10px;
+  font-size: 26px;
+}
+
+.pv-sec h2 svg {
+  color: var(--red);
+}
+
+.pv-sec .ln {
+  flex: 1;
+  height: 1px;
+  background: var(--line);
+}
+
+.pv-sec span {
+  font-size: 13px;
+  color: var(--muted);
+  white-space: nowrap;
+}
+
+/* commitment + updates boxes */
+.pv-commit,
+.pv-update {
+  display: flex;
+  gap: 20px;
+  margin-bottom: 26px;
+  padding: 28px 32px;
+  border-radius: 20px;
+}
+
+.pv-commit {
+  border: 1.5px solid color-mix(in srgb, var(--green) 35%, var(--line));
+  background: color-mix(in srgb, var(--green) 6%, var(--card));
+}
+
+.pv-update {
+  margin-top: 26px;
+  border: 1.5px solid color-mix(in srgb, var(--star) 45%, var(--line));
+  background: color-mix(in srgb, var(--star) 9%, var(--card));
+}
+
+.pv-commit > svg,
+.pv-update > svg {
+  flex: none;
+  width: 38px;
+  height: 38px;
+  color: var(--blue);
+}
+
+.pv-update > svg {
+  color: var(--red);
+}
+
+.pv-commit h3,
+.pv-update h3 {
+  margin-bottom: 6px;
+  font-size: 20px;
+}
+
+.pv-commit p,
+.pv-update p {
+  line-height: 1.65;
+  color: var(--muted);
+}
+
+.pv-commit b {
+  color: var(--ink);
+}
+
+.pv-update a {
+  font-weight: 600;
+  color: var(--blue);
+}
+
+/* badge on the issue cards */
+.pv-badge {
+  position: absolute;
+  top: 14px;
+  right: 14px;
+  z-index: 1;
+  padding: 4px 12px;
+  border-radius: 8px;
+  background: #fff;
+  color: var(--a2);
+  font-size: 12px;
+  font-weight: 800;
+}
+
+.tc-card li.soft svg {
+  color: var(--muted);
+}
+
+/* dark commitment block */
+.pv-dark {
+  position: relative;
+  margin-top: 28px;
+  padding: 44px 28px;
+  border-radius: 22px;
+  overflow: hidden;
+  text-align: center;
+  color: #fff;
+  background: #0f2623;
+}
+
+.pv-dark .tag {
+  position: absolute;
+  top: 0;
+  right: 0;
+  padding: 6px 18px;
+  border-bottom-left-radius: 14px;
+  background: var(--star);
+  color: #1b1b1b;
+  font-size: 13px;
+  font-weight: 800;
+}
+
+.pv-dark .big {
+  width: 34px;
+  height: 34px;
+  color: var(--star);
+}
+
+.pv-dark h3 {
+  margin: 10px 0;
+  font-size: 24px;
+}
+
+.pv-dark p {
+  max-width: 540px;
+  margin: 0 auto 24px;
+  color: rgba(255, 255, 255, .75);
+  line-height: 1.6;
+}
+
+.pv-dark .btns {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 12px;
+}
+
+.pv-call {
+  background: #fff;
+  color: #0f2623;
+}
+
+.pv-wa {
+  background: #1da851;
+  color: #fff;
+}
+
+@media (max-width: 600px) {
+  .pv-commit,
+  .pv-update {
+    flex-direction: column;
+    gap: 12px;
+    padding: 22px 20px;
+  }
+
+  .pv-sec {
+    flex-wrap: wrap;
+  }
+
+  .pv-dark .btns .btn {
+    width: 100%;
+  }
+}

@@ -1,0 +1,27 @@
+/* chat-fab.css: Floating "24/7 Live chat" button.
+   Used by: App.jsx */
+
+.chat-fab {
+  position: fixed;
+  right: 16px;
+  bottom: calc(16px + env(safe-area-inset-bottom, 0px));
+  z-index: 60;
+  background: #25d366;
+  color: #fff;
+  border-radius: 999px;
+  padding: 12px 18px;
+  font-weight: 700;
+  display: flex;
+  gap: 8px;
+  align-items: center;
+  box-shadow: var(--clay-btn);
+}
+
+
+@media (max-width: 600px) {
+  .chat-fab {
+    right: 12px;
+    padding: 10px 14px;
+    font-size: 13px;
+  }
+}

@@ -1,0 +1,383 @@
+/* about-page.css: About Us page.
+   Used by: route /about, components/AboutPage.jsx */
+
+/* ---------- hero ---------- */
+.ab-hero {
+  padding: 64px 0 56px;
+  text-align: center;
+  background:
+    radial-gradient(circle at 50% 0, color-mix(in srgb, var(--blue) 14%, transparent), transparent 65%),
+    var(--bg-alt);
+}
+
+.ab-pill {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  padding: 8px 18px;
+  border-radius: 999px;
+  background: var(--blue-soft);
+  color: var(--ink);
+  font-weight: 700;
+  font-size: 14px;
+}
+
+.ab-pill svg {
+  color: var(--blue);
+}
+
+.ab-hero h1 {
+  max-width: 900px;
+  margin: 22px auto 16px;
+  font-size: clamp(30px, 5vw, 54px);
+  line-height: 1.1;
+}
+
+.ab-hero h1 span {
+  color: var(--blue);
+}
+
+.ab-hero p {
+  max-width: 720px;
+  margin: 0 auto;
+  font-size: 18px;
+  color: var(--muted);
+}
+
+/* ---------- stats strip ---------- */
+.ab-stats {
+  background: var(--card);
+  box-shadow: 0 4px 12px color-mix(in srgb, var(--c-lo) 40%, transparent);
+}
+
+.ab-stats .wrap {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+}
+
+.ab-stats .wrap > div {
+  padding: 26px 12px;
+  text-align: center;
+  border-left: 1px solid var(--line);
+}
+
+.ab-stats .wrap > div:first-child {
+  border-left: 0;
+}
+
+.ab-stats b {
+  display: inline-flex;
+  align-items: center;
+  gap: 4px;
+  font-size: clamp(26px, 3.4vw, 40px);
+  line-height: 1.1;
+  color: var(--blue);
+}
+
+.ab-stats b svg {
+  width: .8em;
+  height: .8em;
+}
+
+.ab-stats span {
+  display: block;
+  margin-top: 4px;
+  font-size: 14px;
+  color: var(--muted);
+}
+
+/* ---------- two-column sections ---------- */
+.ab-journey,
+.ab-promise {
+  padding: 72px 0;
+}
+
+.ab-two {
+  display: grid;
+  grid-template-columns: 1.05fr .95fr;
+  gap: 48px;
+  align-items: start;
+}
+
+.ab-two h2 {
+  margin-bottom: 20px;
+  font-size: clamp(26px, 3.4vw, 36px);
+}
+
+.ab-two p {
+  margin-bottom: 18px;
+  font-size: 17px;
+  line-height: 1.7;
+  color: var(--muted);
+}
+
+.ab-two p strong {
+  color: var(--ink);
+}
+
+.ab-list {
+  display: grid;
+  gap: 14px;
+  margin: 22px 0;
+  padding: 0;
+  list-style: none;
+}
+
+.ab-list li,
+.ab-why li {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  font-weight: 600;
+}
+
+.ab-list svg,
+.ab-why svg {
+  flex: none;
+  color: var(--blue);
+}
+
+/* mission / vision card */
+.ab-card {
+  position: relative;
+  margin-top: 40px;
+  padding: 36px;
+  border-radius: 26px;
+  color: #fff;
+  background: linear-gradient(135deg, var(--blue-dark), var(--blue));
+  box-shadow: var(--clay-glass);
+}
+
+.ab-mark {
+  display: block;
+  width: 64px;
+  height: 64px;
+  margin-bottom: 18px;
+  padding: 6px;
+  border-radius: 16px;
+  background: #fff;
+  object-fit: contain;
+}
+
+.ab-card h3 {
+  margin-bottom: 8px;
+  font-size: 24px;
+}
+
+.ab-card p {
+  margin: 0;
+  font-size: 16px;
+  line-height: 1.6;
+  color: rgba(255, 255, 255, .92);
+}
+
+.ab-card hr {
+  margin: 24px 0;
+  border: 0;
+  border-top: 1px solid rgba(255, 255, 255, .25);
+}
+
+.ab-rating {
+  position: absolute;
+  right: -14px;
+  bottom: -28px;
+  padding: 16px 22px;
+  border-radius: 18px;
+  background: var(--card);
+  color: var(--ink);
+  box-shadow: var(--clay);
+}
+
+.ab-rating b {
+  display: inline-flex;
+  align-items: center;
+  gap: 4px;
+  font-size: 30px;
+  line-height: 1;
+}
+
+.ab-rating b svg {
+  width: .75em;
+  height: .75em;
+}
+
+.ab-rating span {
+  display: block;
+  margin-top: 4px;
+  font-size: 13px;
+  color: var(--muted);
+}
+
+/* ---------- what makes us different ---------- */
+.ab-diff {
+  padding: 72px 0;
+  background: var(--bg-alt);
+}
+
+.ab-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 22px;
+}
+
+.ab-feat {
+  padding: 28px;
+  border-radius: 20px;
+  background: var(--card);
+  box-shadow: var(--clay);
+}
+
+.ab-ic {
+  display: grid;
+  place-items: center;
+  width: 48px;
+  height: 48px;
+  margin-bottom: 16px;
+  border-radius: 14px;
+  background: var(--blue-soft);
+  color: var(--blue);
+}
+
+.ab-feat h3 {
+  margin-bottom: 8px;
+  font-size: 20px;
+}
+
+.ab-feat p {
+  color: var(--muted);
+  line-height: 1.6;
+}
+
+/* ---------- promise ---------- */
+.ab-quote {
+  margin: 24px 0 0;
+  padding: 28px;
+  border-radius: 20px;
+  background: var(--blue-soft);
+  color: var(--ink);
+  font-style: italic;
+  line-height: 1.7;
+}
+
+.ab-quote cite {
+  display: block;
+  margin-top: 16px;
+  font-style: normal;
+  font-weight: 700;
+  color: var(--blue);
+}
+
+.ab-why {
+  display: grid;
+  gap: 14px;
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+.ab-why li {
+  padding: 16px 20px;
+  border-radius: 14px;
+  background: var(--card);
+  box-shadow: var(--clay-sm);
+}
+
+/* ---------- call to action ---------- */
+.ab-cta {
+  padding: 64px 0;
+  text-align: center;
+  color: #fff;
+  background: linear-gradient(135deg, #0a6b64 0%, #0e9f8e 55%, #3dbfa8 100%);
+}
+
+.ab-cta h2 {
+  margin-bottom: 10px;
+  font-size: clamp(26px, 3.6vw, 38px);
+}
+
+.ab-cta p {
+  opacity: .92;
+}
+
+.ab-cta .btns {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 14px;
+  margin-top: 26px;
+}
+
+@media (max-width: 900px) {
+  .ab-two {
+    grid-template-columns: 1fr;
+    gap: 36px;
+  }
+
+  .ab-grid {
+    grid-template-columns: 1fr 1fr;
+  }
+
+  .ab-stats .wrap {
+    grid-template-columns: 1fr 1fr;
+  }
+
+  .ab-stats .wrap > div:nth-child(3) {
+    border-left: 0;
+  }
+}
+
+
+/* ---------- bottom bar ---------- */
+.ab-foot {
+  background: var(--card);
+  border-top: 1px solid var(--line);
+}
+
+.ab-foot .wrap {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 10px 24px;
+  padding-top: 20px;
+  padding-bottom: 20px;
+  font-size: 14px;
+  color: var(--muted);
+}
+
+.ab-foot nav {
+  display: flex;
+  gap: 22px;
+}
+
+.ab-foot a:hover {
+  color: var(--blue);
+}
+
+@media (max-width: 600px) {
+  .ab-hero {
+    padding: 44px 0 40px;
+  }
+
+  .ab-journey,
+  .ab-promise,
+  .ab-diff {
+    padding: 48px 0;
+  }
+
+  .ab-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .ab-card {
+    padding: 28px 22px;
+  }
+
+  .ab-rating {
+    right: 12px;
+  }
+
+  .ab-cta .btns .btn {
+    width: 100%;
+  }
+}

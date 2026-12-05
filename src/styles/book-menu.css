@@ -1,0 +1,49 @@
+/* book-menu.css: "Book Now" dropdown menu.
+   Used by: components/BookMenu.jsx */
+
+.book-menu {
+  position: relative;
+  display: inline-block;
+}
+
+.book-menu .chev {
+  width: 1em;
+  height: 1em;
+}
+
+.book-pop {
+  position: absolute;
+  top: calc(100% + 8px);
+  left: 0;
+  z-index: 80;
+  min-width: 230px;
+  list-style: none;
+  padding: 8px;
+  background: var(--card);
+  border-radius: 16px;
+  box-shadow: var(--clay);
+}
+
+.book-pop button {
+  width: 100%;
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  text-align: left;
+  border: 0;
+  background: none;
+  color: var(--ink);
+  font-weight: 700;
+  font-size: 15px;
+  padding: 10px 12px;
+  border-radius: 10px;
+  cursor: pointer;
+}
+
+.book-pop button svg {
+  color: var(--blue);
+}
+
+.book-pop button:hover {
+  background: var(--blue-soft);
+}

@@ -1,0 +1,11 @@
+:root{
+ --green-950:#082a21;--green-900:#0b3d30;--green-800:#0f4a3a;--green-700:#17604b;--green-600:#2a7a62;--green-50:#eaf2ed;
+ --cream:#f8f4ea;--gold:#c9a45c;
+ --serif:'Playfair Display',Georgia,serif;--sans:'DM Sans',system-ui,-apple-system,'Segoe UI',Roboto,Arial,sans-serif;
+ --outer:#f1ece0;--bg:#f8f4ea;--bg-alt:#f1ece0;--card:#fffdf8;--blue-soft:#eaf2ed;--blue:#0f4a3a;--blue-dark:#0b3d30;
+ --red:#0f4a3a;--green:#17604b;--star:#c9a45c;--ink:#0f3d31;--muted:#5f7a70;--line:#e6e0d0;
+ --c-hi:rgba(255,255,255,.9);--c-lo:rgba(15,61,49,.12);
+ --shadow-sm:0 2px 8px rgba(15,61,49,.08);--shadow-md:0 10px 30px rgba(15,61,49,.12);
+ --clay:var(--shadow-md);--clay-sm:var(--shadow-sm);--clay-press:inset 0 2px 6px rgba(15,61,49,.15);
+ --clay-btn:0 4px 10px rgba(15,61,49,.25);--clay-glass:0 6px 16px rgba(15,61,49,.2);
+}

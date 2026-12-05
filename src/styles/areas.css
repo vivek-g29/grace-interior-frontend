@@ -1,0 +1,42 @@
+/* areas.css: "Areas We Serve Across Dubai" grid on the home page.
+   Used by: components/AreasSection.jsx */
+
+.areas-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(200px, 1fr));
+  gap: 12px;
+}
+
+.area-link {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  text-align: center;
+  min-height: 52px;
+  padding: 10px 12px;
+  border-radius: 12px;
+  background: var(--card);
+  box-shadow: var(--clay-sm);
+  font-weight: 700;
+  font-size: 14.5px;
+  color: var(--ink);
+  text-decoration: none;
+}
+
+.area-link:hover {
+  color: var(--blue);
+  box-shadow: var(--clay);
+}
+
+
+@media (max-width: 600px) {
+  .areas-grid {
+    grid-template-columns: repeat(2, 1fr);
+    gap: 10px;
+  }
+
+  .area-link {
+    min-height: 48px;
+    font-size: 13.5px;
+  }
+}

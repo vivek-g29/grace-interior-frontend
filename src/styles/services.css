@@ -1,0 +1,73 @@
+/* services.css: Home page "Our Services" cards.
+   Used by: components/Services.jsx */
+
+.svc-grid {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 20px;
+}
+
+.svc {
+  background: var(--card);
+  padding: 26px;
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  box-shadow: var(--clay);
+  border-radius: 18px;
+}
+
+.svc-ico {
+  line-height: 1;
+  display: grid;
+  place-items: center;
+  background: var(--blue-soft);
+  box-shadow: var(--clay-sm);
+  width: 56px;
+  height: 56px;
+  border-radius: 16px;
+  font-size: 28px;
+}
+
+.svc h3 {
+  font-size: 19px;
+}
+
+.svc p {
+  color: var(--muted);
+  font-size: 15px;
+}
+
+.svc-items {
+  list-style: none;
+  padding: 0;
+  display: grid;
+  gap: 4px;
+  font-size: 14px;
+  font-weight: 600;
+}
+
+.svc-items li::before {
+  content: "✔ ";
+  color: var(--green);
+}
+
+.svc .btn {
+  margin-top: auto;
+}
+
+.svc-ico svg {
+  color: var(--blue);
+}
+
+@media (max-width: 900px) {
+  .svc-grid {
+    grid-template-columns: 1fr 1fr;
+  }
+}
+
+@media (max-width: 600px) {
+  .svc-grid {
+    grid-template-columns: 1fr;
+  }
+}

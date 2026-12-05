@@ -1,0 +1,376 @@
+/* book-page.css: Service picker page that continues on WhatsApp.
+   Used by: route /book, components/BookPage.jsx (and .bk-done by AreaPage) */
+
+/* ---------- header (same column width as the page) ---------- */
+.bk-top .wrap {
+  max-width: 640px;
+}
+
+.bk-call {
+  margin-left: auto;
+  display: grid;
+  place-items: center;
+  width: 40px;
+  height: 40px;
+  border-radius: 12px;
+  background: var(--blue-soft);
+  color: var(--red);
+}
+
+/* ---------- page body ---------- */
+.bk {
+  max-width: 640px;
+  margin: 0 auto;
+  padding: 24px 20px 120px;
+}
+
+.bk h2 {
+  font-size: 26px;
+}
+
+.bk .lead {
+  color: var(--muted);
+  font-size: 14px;
+  margin: 4px 0 18px;
+}
+
+.bk-group {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  font-size: 15px;
+  margin: 22px 0 12px;
+}
+
+.bk-group .ln {
+  flex: 1;
+  height: 1px;
+  background: var(--line);
+}
+
+.bk-group svg {
+  color: var(--blue);
+}
+
+.bk-note {
+  flex: none;
+  font-size: 12px;
+  font-weight: 600;
+  padding: 3px 10px;
+  border-radius: 999px;
+  background: #fff3d6;
+  color: #a35a08;
+  border: 1px solid #f2d79a;
+}
+
+/* ---------- free inspection card ---------- */
+.bk-free {
+  display: block;
+  width: 100%;
+  padding: 0;
+  margin-bottom: 14px;
+  text-align: left;
+  border: 2px solid var(--blue);
+  border-radius: 16px;
+  overflow: hidden;
+  background: var(--card);
+  color: inherit;
+  cursor: pointer;
+}
+
+.bk-free .top {
+  position: relative;
+  display: flex;
+  align-items: center;
+  gap: 14px;
+  padding: 16px;
+  color: #fff;
+  overflow: hidden;
+  background: linear-gradient(135deg, var(--blue), #0b8f7e 60%, var(--blue-dark));
+}
+
+.bk-free .top::before,
+.bk-free .top::after {
+  content: "";
+  position: absolute;
+  border-radius: 50%;
+  background: rgba(255, 255, 255, .12);
+  pointer-events: none;
+}
+
+.bk-free .top::before {
+  width: 110px;
+  height: 110px;
+  right: -30px;
+  top: -40px;
+}
+
+.bk-free .top::after {
+  width: 80px;
+  height: 80px;
+  right: 10px;
+  bottom: -45px;
+}
+
+.bk-free .tile {
+  position: relative;
+  z-index: 1;
+  display: grid;
+  place-items: center;
+  flex: none;
+  width: 52px;
+  height: 52px;
+  border-radius: 14px;
+  background: rgba(255, 255, 255, .2);
+}
+
+.bk-free .tile svg {
+  width: 26px;
+  height: 26px;
+}
+
+.bk-free .txt {
+  position: relative;
+  z-index: 1;
+  display: flex;
+  flex-direction: column;
+  gap: 3px;
+  flex: 1;
+}
+
+.bk-free .pills {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
+.bk-free .pills b {
+  background: #fff;
+  color: var(--blue-dark);
+  font-size: 11px;
+  letter-spacing: .4px;
+  padding: 2px 8px;
+  border-radius: 6px;
+}
+
+.bk-free .pills i {
+  font-style: normal;
+  font-size: 11px;
+  font-weight: 700;
+  letter-spacing: .6px;
+  text-transform: uppercase;
+  opacity: .9;
+}
+
+.bk-free strong {
+  font-size: 17px;
+  line-height: 1.25;
+}
+
+.bk-free small {
+  font-size: 13px;
+  opacity: .9;
+}
+
+.bk-free .bk-radio {
+  position: relative;
+  z-index: 1;
+  border-color: rgba(255, 255, 255, .85);
+}
+
+.bk-free.on .bk-radio {
+  background: #fff;
+  border-color: #fff;
+  color: var(--blue-dark);
+}
+
+.bk-free .strip {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+  padding: 10px 16px;
+  font-size: 13px;
+  font-weight: 600;
+  background: color-mix(in srgb, var(--blue) 10%, var(--card));
+  color: var(--blue-dark);
+}
+
+.bk-free .strip b {
+  font-size: 14px;
+}
+
+/* ---------- service cards ---------- */
+.bk-item,
+.bk-quote {
+  width: 100%;
+  display: flex;
+  align-items: center;
+  gap: 14px;
+  text-align: left;
+  border: 1.5px solid var(--line);
+  border-radius: 16px;
+  background: var(--card);
+  padding: 10px 14px 10px 10px;
+  margin-bottom: 12px;
+  color: var(--ink);
+}
+
+.bk-item {
+  box-shadow: 0 1px 2px rgba(0, 40, 35, .05);
+  cursor: pointer;
+  transition: border-color .15s, box-shadow .15s;
+}
+
+.bk-item:hover {
+  border-color: color-mix(in srgb, var(--blue) 45%, var(--line));
+}
+
+.bk-item.on {
+  border-color: var(--blue);
+  box-shadow: 0 0 0 1px var(--blue);
+}
+
+.bk-thumb {
+  display: grid;
+  place-items: center;
+  flex: none;
+  width: 60px;
+  height: 60px;
+  border-radius: 10px;
+  overflow: hidden;
+  background: var(--blue-soft);
+  color: var(--blue);
+}
+
+.bk-thumb img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+.bk-thumb svg {
+  width: 26px;
+  height: 26px;
+}
+
+.bk-txt {
+  display: flex;
+  flex-direction: column;
+  gap: 2px;
+  flex: 1;
+  min-width: 0;
+}
+
+.bk-txt b {
+  font-size: 15px;
+}
+
+.bk-txt small {
+  color: var(--muted);
+  font-size: 12.5px;
+  line-height: 1.35;
+}
+
+
+
+
+.bk-radio {
+  display: grid;
+  place-items: center;
+  flex: none;
+  width: 24px;
+  height: 24px;
+  border-radius: 50%;
+  border: 1.5px solid color-mix(in srgb, var(--muted) 45%, transparent);
+}
+
+.bk-radio svg {
+  width: 14px;
+  height: 14px;
+}
+
+.bk-item.on .bk-radio {
+  background: var(--blue);
+  border-color: var(--blue);
+  color: #fff;
+}
+
+.bk-qbtn {
+  flex: none;
+  padding: 9px 18px;
+  border-radius: 10px;
+  background: #1da851;
+  color: #fff;
+  font-weight: 700;
+  font-size: 14px;
+}
+
+.bk-care {
+  text-align: center;
+  color: var(--muted);
+  font-size: 14px;
+  margin: 6px 0 4px;
+}
+
+.bk-care a {
+  display: inline-block;
+  margin-top: 6px;
+  font-weight: 800;
+  color: var(--blue);
+}
+
+/* ---------- bottom bar ---------- */
+.bk-bar {
+  position: fixed;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  z-index: 60;
+  background: var(--card);
+  box-shadow: 0 -4px 12px color-mix(in srgb, var(--c-lo) 50%, transparent);
+  padding: 12px 0 calc(12px + env(safe-area-inset-bottom, 0px));
+}
+
+.bk-bar .in {
+  max-width: 640px;
+  margin: 0 auto;
+  padding: 0 20px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+}
+
+.bk-bar .cnt {
+  font-weight: 700;
+  color: var(--muted);
+}
+
+.bk-go {
+  background: #1da851;
+  color: #fff;
+  box-shadow: var(--clay-btn);
+}
+
+.bk-go.is-off {
+  opacity: .45;
+  pointer-events: none;
+}
+
+/* ---------- message screen (also used by the area page "not found") ---------- */
+.bk-done {
+  text-align: center;
+  padding: 72px 20px;
+}
+
+.bk-done svg {
+  width: 64px;
+  height: 64px;
+  color: var(--green);
+}
+
+.bk-done p {
+  color: var(--muted);
+  margin: 8px 0 20px;
+}

@@ -1,0 +1,305 @@
+/* amc-page.css: AMC page.
+   Used by: route /amc, components/AmcPage.jsx */
+
+.amc-hero {
+  text-align: center;
+  padding: 48px 0 32px;
+  max-width: 720px;
+  margin: 0 auto;
+}
+
+.amc-hero h1 {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 12px;
+  font-size: clamp(26px, 4vw, 40px);
+  color: var(--ink);
+}
+
+.amc-hero h1 svg {
+  width: 1em;
+  height: 1em;
+  color: var(--blue);
+}
+
+.amc-hero p {
+  margin-top: 12px;
+  color: var(--muted);
+  font-size: 17px;
+}
+
+.amc-grid {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 20px;
+  padding-bottom: 56px;
+}
+
+.amc-card {
+  background: var(--card);
+  border-radius: 18px;
+  box-shadow: var(--clay);
+  overflow: hidden;
+  display: flex;
+  flex-direction: column;
+}
+
+.amc-card .cover {
+  position: relative;
+  height: 170px;
+  padding: 16px;
+  display: flex;
+  flex-direction: column;
+  justify-content: flex-end;
+  color: #fff;
+  background: linear-gradient(160deg, var(--a1), var(--a2));
+}
+
+.amc-card .big {
+  position: absolute;
+  inset: 0 0 30px;
+  display: grid;
+  place-items: center;
+  opacity: .9;
+}
+
+.amc-card .big svg {
+  width: 64px;
+  height: 64px;
+  stroke-width: 1.5;
+}
+
+.amc-card .tag {
+  position: absolute;
+  top: 12px;
+  right: 12px;
+  z-index: 1;
+  font-size: 11px;
+  font-weight: 800;
+  letter-spacing: .5px;
+  padding: 4px 10px;
+  border-radius: 8px;
+  background: rgba(255, 255, 255, .28);
+}
+
+.amc-card h3 {
+  position: relative;
+  color: #fff;
+  font-size: 19px;
+}
+
+.amc-body {
+  padding: 18px;
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+  flex: 1;
+}
+
+.amc-body p {
+  color: var(--muted);
+  font-size: 14px;
+}
+
+.amc-body ul {
+  list-style: none;
+  padding: 0;
+  display: grid;
+  gap: 8px;
+  font-size: 14px;
+  font-weight: 600;
+}
+
+.amc-body li {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
+.amc-body li svg {
+  flex: none;
+  color: var(--a2);
+}
+
+.amc-quote {
+  margin-top: auto;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+  color: #fff;
+  box-shadow: var(--clay-btn);
+  background: var(--a2);
+}
+
+@media (max-width: 1000px) {
+  .amc-grid {
+    grid-template-columns: 1fr 1fr;
+  }
+}
+
+@media (max-width: 600px) {
+  .amc-grid {
+    grid-template-columns: 1fr;
+  }
+}
+
+
+/* ---------- villa feature ---------- */
+.amc-villa {
+  display: grid;
+  grid-template-columns: 1.15fr .85fr;
+  gap: 32px;
+  align-items: center;
+  margin-bottom: 36px;
+  padding: 44px 48px;
+  border-radius: 28px;
+  color: #fff;
+  overflow: hidden;
+  background:
+    radial-gradient(circle at 78% 50%, rgba(61, 191, 168, .28), transparent 55%),
+    linear-gradient(135deg, #071a18, #0c2825);
+}
+
+.amc-pill {
+  display: inline-block;
+  margin-bottom: 18px;
+  padding: 6px 14px;
+  border-radius: 999px;
+  border: 1px solid rgba(111, 224, 200, .45);
+  color: #6fe0c8;
+  font-size: 12px;
+  font-weight: 700;
+  letter-spacing: 1px;
+  text-transform: uppercase;
+}
+
+.amc-villa h2 {
+  margin-bottom: 16px;
+  font-size: clamp(28px, 4vw, 42px);
+  line-height: 1.1;
+}
+
+.amc-villa h2 span {
+  color: #6fe0c8;
+}
+
+.amc-villa p {
+  max-width: 520px;
+  margin-bottom: 22px;
+  font-size: 15px;
+  color: rgba(255, 255, 255, .82);
+}
+
+.amc-facts {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+  list-style: none;
+  padding: 0;
+  margin-bottom: 24px;
+}
+
+.amc-facts li {
+  display: flex;
+  flex-direction: column;
+  gap: 2px;
+  min-width: 118px;
+  padding: 10px 14px;
+  border-radius: 12px;
+  background: rgba(255, 255, 255, .06);
+  border: 1px solid rgba(255, 255, 255, .14);
+}
+
+.amc-facts b {
+  font-size: 14px;
+}
+
+.amc-facts span {
+  font-size: 12px;
+  color: rgba(255, 255, 255, .6);
+}
+
+.amc-villa-btn {
+  background: #1da851;
+  color: #fff;
+  box-shadow: var(--clay-btn);
+}
+
+.amc-villa small {
+  display: block;
+  margin-top: 12px;
+  font-size: 12px;
+  color: rgba(255, 255, 255, .6);
+}
+
+.amc-phone {
+  position: relative;
+  justify-self: center;
+  width: min(250px, 100%);
+  aspect-ratio: 9 / 16;
+  overflow: hidden;
+  border: 6px solid #0b1514;
+  border-radius: 30px;
+  background: #000;
+  box-shadow: 0 0 0 1px rgba(255, 255, 255, .12), 0 0 60px rgba(61, 191, 168, .35), 0 20px 40px rgba(0, 0, 0, .5);
+}
+
+.amc-phone video {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+.amc-live {
+  position: absolute;
+  top: 12px;
+  left: 12px;
+  z-index: 2;
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  padding: 4px 10px;
+  border-radius: 8px;
+  background: rgba(0, 0, 0, .6);
+  font-size: 11px;
+  font-weight: 800;
+  letter-spacing: .6px;
+  text-transform: uppercase;
+}
+
+.amc-live i {
+  width: 7px;
+  height: 7px;
+  border-radius: 50%;
+  background: #ff4d4d;
+}
+
+.amc-page .ac-help {
+  padding-bottom: 56px;
+}
+
+@media (max-width: 900px) {
+  .amc-villa {
+    grid-template-columns: 1fr;
+    padding: 32px 24px;
+  }
+}
+
+
+/* amc-page.css */
+@media (max-width: 600px) {
+  .amc-hero {
+    padding: 32px 0 24px;
+  }
+
+  .amc-hero h1 {
+    flex-wrap: wrap;
+  }
+
+  .amc-facts li {
+    flex: 1 1 calc(50% - 10px);
+    min-width: 0;
+  }
+}
