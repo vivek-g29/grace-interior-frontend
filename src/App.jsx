@@ -2,6 +2,7 @@ import { useEffect, useState } from 'react';
 import { DEFAULT_SITE } from './config.js';
 import { fetchSiteConfig } from './api.js';
 import { useRoute } from './router.js';
+import { applySeo } from './seo.js';
 import Layout from './components/Layout.jsx';
 import PageHero from './components/PageHero.jsx';
 import HomePage from './components/HomePage.jsx';
@@ -34,6 +35,7 @@ export default function App() {
   }, []);
 
   useEffect(() => { window.scrollTo(0, 0); }, [path]);
+  useEffect(() => { applySeo(path); }, [path, site.brandName]);
 
   let page;
   if (path === '/services') page = <ServicesPage site={site} />;
