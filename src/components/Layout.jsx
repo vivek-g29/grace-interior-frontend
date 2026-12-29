@@ -1,8 +1,11 @@
 import { MessageCircle } from 'lucide-react';
 import Header from './Header.jsx';
 import Footer from './Footer.jsx';
+import { useReveal } from '../reveal.js';
 
 export default function Layout({ site, path, children }) {
+  useReveal();
+
   return (
     <>
       <Header site={site} path={path} />

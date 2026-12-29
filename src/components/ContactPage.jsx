@@ -27,7 +27,7 @@ export default function ContactPage({ site }) {
           <input required placeholder="Full Name *" value={v.name} onChange={set('name')} />
           <input required type="tel" placeholder="Phone Number *" value={v.phone} onChange={set('phone')} />
           <input required type="email" placeholder="Email Address *" value={v.email} onChange={set('email')} />
-          <select value={v.service} onChange={set('service')}><option value="">Select Service</option>{SERVICE_CATS.map((c) => <option key={c.id}>{c.title}</option>)}</select>
+          <select value={v.service} onChange={set('service')}><option value="">Select Service</option>{SERVICE_CATS.flatMap((c) => [c, ...(c.children || [])]).map((c) => <option key={c.id}>{c.title}</option>)}</select>
           <textarea required rows={4} placeholder="Your Message *" value={v.message} onChange={set('message')} />
           <button className="g-btn g-btn-dark wide" type="submit">Send Message</button>
         </form>

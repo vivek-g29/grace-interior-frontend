@@ -1181,13 +1181,10 @@ a {
         gap: 14px 20px
     }
 }
-
-
 /* home hero heading */
 .g-hero.dark .g-title { max-width: 680px; font-size: clamp(32px, 4.2vw, 54px); }
 .g-title > * { display: block; }
-.g-title .g-nw { white-space: nowrap; }
-.g-title .g-lead { margin: 14px 0 6px; font-size: .42em; font-weight: 500; letter-spacing: .18em; text-transform: uppercase; color: rgba(255, 255, 255, .85); }
+.g-title .g-lead { margin: 14px 0 6px; font-family: inherit; font-size: .42em; font-weight: 500; letter-spacing: .18em; text-transform: uppercase; color: rgba(255, 255, 255, .85); }
 .g-hero.dark .g-title .g-shine {
     background: linear-gradient(100deg, var(--gold) 40%, #fff1cc 50%, var(--gold) 60%) 0 0 / 250% 100%;
     -webkit-background-clip: text; background-clip: text;
@@ -1204,3 +1201,23 @@ a {
 @media (prefers-reduced-motion: reduce) {
     .g-in, .g-hero.dark .g-title .g-shine { animation: none; }
 }
+.g-title .g-nw { white-space: nowrap; }
+
+/* heading shine, keeps each heading's own colour */
+#top h1:not(.g-title), #top h2, #top h1:not(.g-title) em, #top h2 em {
+    background: linear-gradient(100deg, currentColor 42%, var(--gold) 50%, currentColor 58%) 0 0 / 250% 100%;
+    -webkit-background-clip: text; background-clip: text;
+    -webkit-text-fill-color: transparent; text-shadow: none;
+    animation: g-shine 4s linear infinite;
+}
+#top h1:not(.g-title) em, #top h2 em {
+    background-image: linear-gradient(100deg, currentColor 42%, #fff1cc 50%, currentColor 58%);
+}
+@media (prefers-reduced-motion: reduce) {
+    #top h1, #top h2, #top h1 em, #top h2 em { animation: none; }
+}
+
+/* sub-services under Interior Fit-Out */
+.g-dd-menu a.sub { padding-left: 40px; font-size: 13px; }
+.g-footer a.sub { padding-left: 14px; }
+.g-card-b b small { display: block; margin-top: 4px; font-size: 12px; font-weight: 400; opacity: .75; }

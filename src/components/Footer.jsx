@@ -18,7 +18,8 @@ export default function Footer({ site }) {
       <div className="g-wrap g-fgrid">
         <div><Brand light /><p className="g-tag">Design &nbsp;|&nbsp; Maintain &nbsp;|&nbsp; Enhance</p></div>
         <div><h4>Quick Links</h4>{links.map(([l, h]) => <a key={h} href={h}>{l}</a>)}</div>
-        <div><h4>Our Services</h4>{SERVICE_CATS.filter((c) => c.id !== 'amc').map((c) => <a key={c.id} href={c.href}>{c.title}</a>)}</div>
+        <div><h4>Our Services</h4>{SERVICE_CATS.filter((c) => c.id !== 'amc').flatMap((c) => [c, ...(c.children || []).map((s) => ({ ...s, sub: true }))])
+          .map((c) => <a key={c.id} href={c.href} className={c.sub ? 'sub' : ''}>{c.title}</a>)}</div>
         <div>
           <h4>Get In Touch</h4>
           <a href={`tel:${site.phone}`}><Phone /> {site.phoneLabel}</a>
@@ -33,12 +34,9 @@ export default function Footer({ site }) {
         </div>
       </div>
       <div className="g-wrap g-fbar">
-        <span>© {new Date().getFullYear()} Grace Interior Decoration L.L.C — Interior Design &amp; Property Maintenance Services in Dubai, UAE.</span>
+        <span>© {new Date().getFullYear()} Grace Interior Decoration L.L.C. — Interior Design &amp; Property Maintenance Services in Dubai, UAE.</span>
         <span><a href="/terms">Terms</a> · <a href="/privacy">Privacy</a> · <a href="/careers">Careers</a></span>
       </div>
     </footer>
   );
 }
-
-
-

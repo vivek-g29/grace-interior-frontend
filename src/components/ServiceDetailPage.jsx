@@ -231,13 +231,17 @@ import Logo from './Logo.jsx';
 import AcServices from './AcServices.jsx';
 import { QUOTE_TABS } from '../data/quotes.js';
 import { AC_PAGE } from '../data/acServices.js';
+import { DESIGN_PAGE, DECORATION_PAGE } from '../data/interiorServices.js';
+import { SERVICE_CATS } from '../data/categories.js';
 import { ELECTRICAL_PAGE, PLUMBING_PAGE, HANDYMAN_PAGE } from '../data/tradeServices.js';
 
-const PAGES = { ac: AC_PAGE, electrical: ELECTRICAL_PAGE, plumbing: PLUMBING_PAGE, handyman: HANDYMAN_PAGE };
+const PAGES = { design: DESIGN_PAGE, decoration: DECORATION_PAGE, ac: AC_PAGE, electrical: ELECTRICAL_PAGE, plumbing: PLUMBING_PAGE, handyman: HANDYMAN_PAGE };
+const MAIN = SERVICE_CATS.filter((c) => c.id !== 'amc');
 
 const initialTab = () => {
   const c = new URLSearchParams(window.location.search).get('cat');
-  return PAGES[c] ? c : 'ac';
+  if (c === 'fitout') return 'electrical';
+  return PAGES[c] ? c : 'design';
 };
 
 export default function ServicesPage({ site }) {
@@ -249,6 +253,8 @@ export default function ServicesPage({ site }) {
     setTabId(id);
         window.history.replaceState(window.history.state, '', `/services?cat=${id}`);
   };
+
+  const isFitOut = QUOTE_TABS.some((t) => t.id === tabId);
 
   return (
     <>
@@ -262,13 +268,26 @@ export default function ServicesPage({ site }) {
 
       <nav className="sv-tabs" aria-label="Service categories">
         <div className="wrap">
-          {QUOTE_TABS.map((t) => (
-            <button type="button" key={t.id} className={`sv-tab${t.id === tabId ? ' on' : ''}`}
-                    aria-pressed={t.id === tabId} onClick={() => pick(t.id)}>
-              <t.icon /> {t.label}
-            </button>
-          ))}
+          {MAIN.map((c) => {
+            const on = c.children ? isFitOut : c.id === tabId;
+            return (
+              <button type="button" key={c.id} className={`sv-tab${on ? ' on' : ''}`}
+                      aria-pressed={on} onClick={() => pick(c.children ? 'electrical' : c.id)}>
+                <c.icon /> {c.title}
+              </button>
+            );
+          })}
         </div>
+        {isFitOut && (
+          <div className="wrap">
+            {QUOTE_TABS.map((t) => (
+              <button type="button" key={t.id} className={`sv-tab${t.id === tabId ? ' on' : ''}`}
+                      aria-pressed={t.id === tabId} onClick={() => pick(t.id)}>
+                <t.icon /> {t.label}
+              </button>
+            ))}
+          </div>
+        )}
       </nav>
 
       <main className="wrap sv-page">

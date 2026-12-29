@@ -8,7 +8,7 @@ import { SERVICE_CATS } from '../data/categories.js';
 export default function ServicesPage({ site }) {
   const cat = new URLSearchParams(window.location.search).get('cat');
   useEffect(() => { document.title = 'Our Services | Grace Interior Decoration L.L.C.'; }, []);
-  if (cat) return <ServiceDetailPage site={site} />;
+  if (cat) return <ServiceDetailPage key={cat} site={site} />;
   return (
     <main>
       <PageHero eyebrow="Our Services" title={<>Complete Solutions<br />for Your Property</>} text="From beautiful interiors to essential maintenance, we provide everything you need — under one roof." img={['design/services-hero.jpg', 'design/hero-interior.jpg', 'hero-dubai.jpg']} />

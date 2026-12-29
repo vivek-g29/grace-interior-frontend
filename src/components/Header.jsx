@@ -31,7 +31,8 @@ export default function Header({ site, path }) {
             <div className="g-dd" key={n.href}>
               <a href={n.href} className={on(n.href) ? 'on' : ''}>{n.label} <ChevronDown className="chev" /></a>
               <div className="g-dd-menu">
-                {SERVICE_CATS.map((c) => <a key={c.id} href={c.href}><c.icon /> {c.title}</a>)}
+                {SERVICE_CATS.flatMap((c) => [c, ...(c.children || []).map((s) => ({ ...s, sub: true }))])
+                  .map((c) => <a key={c.id} href={c.href} className={c.sub ? 'sub' : ''}><c.icon /> {c.title}</a>)}
               </div>
             </div>
           ) : <a key={n.href} href={n.href} className={on(n.href) ? 'on' : ''}>{n.label}</a>)}

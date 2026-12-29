@@ -24,12 +24,12 @@ export default function HomePage() {
 
       <section className="g-wrap g-sec">
         <div className="g-sechead"><div><span className="g-eye dark">Our Services</span><h2>One Partner for Your Complete Property Care</h2></div><a href="/services" className="g-more">View All Services →</a></div>
-        <div className="g-cards5">
+        <div className="g-cards3">
           {HOME_CATS.map((c) => (
             <a className="g-card" href={c.href} key={c.id}>
               <div className="g-card-img"><Img srcs={c.img} alt={c.title}><span className="g-ph" /></Img></div>
               <span className="g-badge"><c.icon /></span>
-              <div className="g-card-b"><b>{c.title}</b><ArrowRight /></div>
+              <div className="g-card-b"><b>{c.title}{c.children && <small>{c.blurb}</small>}</b><ArrowRight /></div>
             </a>
           ))}
         </div>

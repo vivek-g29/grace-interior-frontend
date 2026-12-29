@@ -44,3 +44,17 @@ export const INTERIOR_PAGE = {
     },
   ],
 };
+
+const ALL = INTERIOR_PAGE.groups.flatMap((g) => g.items);
+const page = (id, title, icon, intro, ids) => ({
+  id, title, icon, intro,
+  groups: [{ id: `${id}-list`, title, icon, items: ALL.filter((i) => ids.includes(i.id)) }],
+});
+
+export const DESIGN_PAGE = page('design', 'Interior Design', Ruler,
+  'Planning your home, villa or office. Tell us about your space and we will send you a quotation.',
+  ['interior-design-consultation', 'space-planning', 'lighting-design']);
+
+export const DECORATION_PAGE = page('decoration', 'Interior Decoration', Sofa,
+  'Finishes and furnishings that bring a space together.',
+  ['decoration-styling', 'wall-finishes-painting', 'curtains-blinds', 'custom-furniture-joinery']);
