@@ -31,7 +31,7 @@ export const PROJECTS = [
   { id: 'm3', category: 'maintenance', file: 'technician-outdoor.jpg', title: 'Outdoor Unit Diagnostics', subtitle: 'Electrical and refrigerant check' },
   { id: 'm4', category: 'maintenance', file: 'unit-internals.jpg', title: 'Compressor & Copper Piping', subtitle: 'Inspection and repair' },
   { id: 'm5', category: 'maintenance', file: 'pcb-repair-2.jpg', title: 'Inverter PCB Replaced', subtitle: 'Control board repair' },
-  { id: 'm6', category: 'maintenance', file: 'villa-ac-renovation.mp4', video: true, title: 'Villa Renovation Works', subtitle: 'Complete villa work' },
+  { id: 'm6', category: 'maintenance', file: 'villa-ac-renovation.mp4', video: true, title: 'Villa Renovation Work', subtitle: 'Complete villa work' },
   { id: 'm7', category: 'maintenance', file: 'ac-technician-action.mp4', video: true, title: 'Technician at Work', subtitle: 'Hands-on outdoor unit servicing' },
   { id: 'm8', category: 'maintenance', file: 'pcb-repair-1.jpg', title: 'PCB Diagnostics', subtitle: 'Fault finding on the control board' },
   { id: 'm9', category: 'maintenance', file: 'thermometer.jpg', title: 'Cooling Performance Test', subtitle: 'Temperature check after service' },
