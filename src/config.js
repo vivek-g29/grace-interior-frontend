@@ -7,7 +7,7 @@ const env = import.meta.env;
  */
 export const DEFAULT_SITE = {
   brandName: env.VITE_SITE_BRAND_NAME || 'GRACE',
-  phone: env.VITE_SITE_PHONE || '+97142584455',
+  phone: env.VITE_SITE_PHONE || '+971042584555',
   phoneLabel: env.VITE_SITE_PHONE_LABEL || '+97142584455',
   email: env.VITE_SITE_EMAIL || 'info@graceinteriorme.in',
   whatsapp: env.VITE_SITE_WHATSAPP || 'https://wa.me/971529248822',
