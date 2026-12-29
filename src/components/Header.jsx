@@ -1,5 +1,5 @@
 import { useState } from 'react';
-import { Phone, ChevronDown, Menu, X, Home } from 'lucide-react';
+import { Phone, ChevronDown, Menu, X } from 'lucide-react';
 import { SERVICE_CATS } from '../data/categories.js';
 
 const NAV = [
@@ -13,8 +13,8 @@ const NAV = [
 export function Brand({ light }) {
   return (
     <a className={`g-brand${light ? ' light' : ''}`} href="/" aria-label="Grace Interior Decoration L.L.C. home">
-      <span className="g-brand-ico"><Home strokeWidth={1.6} /></span>
-      <span><b>GRACE</b><small>Interior Decoration L.L.C.</small></span>
+      <span className="g-brand-ico"><img src="/logo.png" alt="" /></span>
+      <span><b>Grace</b><small>Interior decoration L.L.C</small></span>
     </a>
   );
 }

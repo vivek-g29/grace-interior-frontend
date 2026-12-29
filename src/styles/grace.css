@@ -147,6 +147,12 @@ a {
     height: 100%
 }
 
+.g-brand-ico img {
+    width: 100%;
+    height: 100%;
+    object-fit: contain
+}
+
 .g-brand b {
     display: block;
     font: 600 24px/1 var(--serif);
@@ -157,10 +163,10 @@ a {
 .g-brand small {
     display: block;
     margin-top: 3px;
-    font-size: 8.5px;
+    font-size: 13px;
     font-weight: 600;
     letter-spacing: .1em;
-    text-transform: uppercase;
+    text-transform: none;
     color: var(--green-700);
     white-space: nowrap
 }
@@ -908,6 +914,26 @@ a {
 .g-tag {
     margin: 14px 0 0;
     font-size: 13px
+}
+
+/* footer brand: same layout as header */
+.g-footer .g-brand {
+    gap: 10px;
+    margin: 0;
+    opacity: 1
+}
+
+.g-footer .g-brand span {
+    display: block;
+    margin: 0;
+    opacity: 1
+}
+
+.g-footer .g-brand .g-brand-ico {
+    display: grid;
+    width: 44px;
+    height: 44px;
+    flex: none
 }
 
 .g-social {

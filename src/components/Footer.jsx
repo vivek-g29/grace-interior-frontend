@@ -33,9 +33,12 @@ export default function Footer({ site }) {
         </div>
       </div>
       <div className="g-wrap g-fbar">
-        <span>© {new Date().getFullYear()} Grace Interior Decoration L.L.C. — Interior Design &amp; Property Maintenance Services in Dubai, UAE.</span>
+        <span>© {new Date().getFullYear()} Grace Interior Decoration L.L.C — Interior Design &amp; Property Maintenance Services in Dubai, UAE.</span>
         <span><a href="/terms">Terms</a> · <a href="/privacy">Privacy</a> · <a href="/careers">Careers</a></span>
       </div>
     </footer>
   );
 }
+
+
+
