@@ -10,9 +10,13 @@ export default function HomePage() {
       <section className="g-hero dark">
         <div className="g-hero-img"><Img srcs={['design/hero-interior.jpg', 'hero-dubai.jpg', 'FreezeAC-technician.png']} alt="Elegant living room in Dubai" /></div>
         <div className="g-wrap g-hero-txt">
-          <span className="g-eye">Interior Design · Property Care · Home renovation and remodeling</span>
-          <h1>A better space.<br /><em>A better way to live.</em></h1>
-          <p>Thoughtful interiors, home renovation & remodeling, and dependable property maintenance — all under one roof in Dubai.</p>
+          <span className="g-eye g-in g-d1">Welcome To</span>
+          <h1 className="g-title">
+            <span className="g-name g-in g-d2">Grace Interior Decoration</span>
+            <span className="g-lead g-in g-d3">We Are a Leading</span>
+            <em className="g-shine g-in g-d4">Design, Decoration and <span className="g-nw">Fit-Out</span></em>
+          </h1>
+          <p className="g-in g-d5">Company in Dubai, UAE</p>
           <div className="g-row"><a className="g-btn g-btn-gold" href="/services">Explore Our Services <ArrowRight /></a><a className="g-btn g-btn-ghost" href="/book">Book a Service</a></div>
           <div className="g-chips">{HOME_CATS.map((c) => <a key={c.id} href={c.href}><c.icon /> {c.title}</a>)}</div>
         </div>

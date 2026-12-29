@@ -1181,3 +1181,26 @@ a {
         gap: 14px 20px
     }
 }
+
+
+/* home hero heading */
+.g-hero.dark .g-title { max-width: 680px; font-size: clamp(32px, 4.2vw, 54px); }
+.g-title > * { display: block; }
+.g-title .g-nw { white-space: nowrap; }
+.g-title .g-lead { margin: 14px 0 6px; font-size: .42em; font-weight: 500; letter-spacing: .18em; text-transform: uppercase; color: rgba(255, 255, 255, .85); }
+.g-hero.dark .g-title .g-shine {
+    background: linear-gradient(100deg, var(--gold) 40%, #fff1cc 50%, var(--gold) 60%) 0 0 / 250% 100%;
+    -webkit-background-clip: text; background-clip: text;
+    color: transparent; text-shadow: none; padding-bottom: .08em;
+}
+.g-in { animation: g-up .8s ease both; }
+.g-d2 { animation-delay: .15s; }
+.g-d3 { animation-delay: .3s; }
+.g-d4 { animation-delay: .45s; }
+.g-d5 { animation-delay: .6s; }
+.g-hero.dark .g-title .g-shine { animation: g-up .8s .45s ease both, g-shine 4s 1.4s linear infinite; }
+@keyframes g-up { from { opacity: 0; transform: translateY(22px); } to { opacity: 1; transform: none; } }
+@keyframes g-shine { from { background-position: 100% 0; } to { background-position: -66% 0; } }
+@media (prefers-reduced-motion: reduce) {
+    .g-in, .g-hero.dark .g-title .g-shine { animation: none; }
+}
